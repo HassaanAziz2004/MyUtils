@@ -11,7 +11,7 @@ public class MyUtilsTest {
 
     @Test
     void testEsTraspas() {
-        assertTrue(MyUtils.esTraspas(2020));
+        assertTrue(MyUtils.esTraspas(2020)); // esta parte funciona perfectamente
         assertFalse(MyUtils.esTraspas(2019));
         assertTrue(MyUtils.esTraspas(2000));
         assertFalse(MyUtils.esTraspas(1900));
@@ -19,7 +19,7 @@ public class MyUtilsTest {
 
     @Test
     void testEsPrimer() {
-        assertTrue(MyUtils.esPrimer(2));
+        assertTrue(MyUtils.esPrimer(2)); // este parte funciona perfectamente
         assertTrue(MyUtils.esPrimer(13));
         assertFalse(MyUtils.esPrimer(15));
         assertFalse(MyUtils.esPrimer(1));
@@ -28,13 +28,13 @@ public class MyUtilsTest {
 
     @Test
     void testFactorial() {
-        assertEquals(1, MyUtils.factorial(0));
+        assertEquals(1, MyUtils.factorial(0)); // este parte funciona perfectamente
         assertEquals(1, MyUtils.factorial(1));
         assertEquals(120, MyUtils.factorial(5));
     }
 
     @Test
     void testFactorialNegatiu() {
-        assertThrows(IllegalArgumentException.class, () -> MyUtils.factorial(-1));
+        assertThrows(IllegalArgumentException.class, () -> MyUtils.factorial(-1)); // este parte funciona perfectamente
     }
 }
