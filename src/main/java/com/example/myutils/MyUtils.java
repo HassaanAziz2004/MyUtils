@@ -1,7 +1,6 @@
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
-
 package com.example.myutils;
 
 public class MyUtils {
@@ -13,20 +12,62 @@ public class MyUtils {
     }
 
     public static boolean esPrimer(int n) {
-        if (n <= 1) return false;
+        if (n <= 1) {
+            return false;
+        }
         for (int i = 2; i <= Math.sqrt(n); i++) {
-            if (n % i == 0) return false;
+            if (n % i == 0) {
+                return false;
+            }
         }
         return true;
     }
 
     public static long factorial(int n) {
-        if (n < 0) throw new IllegalArgumentException("n ha de ser >= 0");
+        if (n < 0) {
+            throw new IllegalArgumentException("n ha de ser >= 0");
+        }
         long res = 1;
-        for (int i = 2; i <= n; i++) res *= i;
+        for (int i = 2; i <= n; i++) {
+            res *= i;
+        }
         return res;
         // Recursivament és més elegant pero així és millor. Comentari afegit per fer justificar un commit
         // Entendido
     }
-}
 
+    public static boolean comprobarSiEsDivisiblePerDos(int n) {
+        return (n % 2 == 0);
+    }
+
+    public static String PedirNombreDelUsuario(String nom) {
+        return nom;
+    }
+
+    public static int Calculadora(int n, int n1, int n2) {
+        int valorFinal;
+        switch (n) {
+            case 1 ->
+                valorFinal = n1 + n2;
+            case 2 ->
+                valorFinal = n1 - n2;
+            case 3 ->
+                valorFinal = n1 * n2;
+            case 4 -> {
+                if (n1 == 0 || n2 == 0) {
+                    valorFinal = 0;
+                } else {
+                    valorFinal = n1 / n2;
+                }
+            }
+            default ->
+                throw new AssertionError();
+        }
+        return valorFinal;
+    }
+
+    public static String invertirCadena(String s) {
+        if (s == null) {return null;};
+        return new StringBuilder(s).reverse().toString();
+    }
+}

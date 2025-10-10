@@ -32,7 +32,7 @@ public class MyUtilsTest {
         assertEquals(1, MyUtils.factorial(1));
         assertEquals(120, MyUtils.factorial(5));
     }
-
+    
     @Test
     void testFactorialNegatiu() {
         assertThrows(IllegalArgumentException.class, () -> MyUtils.factorial(-1)); // este parte funciona perfectamente
