@@ -36,38 +36,37 @@ public class MyUtils {
         // Entendido
     }
 
-    public static boolean comprobarSiEsDivisiblePerDos(int n) {
-        return (n % 2 == 0);
-    }
-
-    public static String PedirNombreDelUsuario(String nom) {
-        return nom;
-    }
-
-    public static int Calculadora(int n, int n1, int n2) {
-        int valorFinal;
-        switch (n) {
-            case 1 ->
-                valorFinal = n1 + n2;
-            case 2 ->
-                valorFinal = n1 - n2;
-            case 3 ->
-                valorFinal = n1 * n2;
-            case 4 -> {
-                if (n1 == 0 || n2 == 0) {
-                    valorFinal = 0;
-                } else {
-                    valorFinal = n1 / n2;
-                }
-            }
-            default ->
-                throw new AssertionError();
+    public static int ProperPrimer(int numero) {
+        int cantidat = numero + 1;
+        while (!esPrimer(cantidat)) {
+            cantidat++;
         }
-        return valorFinal;
+        return cantidat;
+    }
+
+    public static int SumrDigits(int numero) {
+        int suma = 0;
+        while (numero > 0) {
+            suma += numero % 10;
+            numero /= 10;
+        }
+        return suma;
+    }
+
+    public static int extreureMaxim(int[] array) {
+        int maxim = array[0];
+        for (int valor : array) {
+            if (valor > maxim) {
+                maxim = valor;
+            }
+        }
+        return maxim;
     }
 
     public static String invertirCadena(String s) {
-        if (s == null) {return null;};
+        if (s == null) {
+            return null;
+        };
         return new StringBuilder(s).reverse().toString();
     }
 }
